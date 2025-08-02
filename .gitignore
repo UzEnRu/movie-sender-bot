@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Env files
+.env
+
+# macOS
+.DS_Store
+
+# VSCode settings (ixtiyoriy)
+.vscode/
